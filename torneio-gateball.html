@@ -1,0 +1,833 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>8o Torneio de Gateball da Federação Sul Matogrossense</title>
+    <meta
+      name="description"
+      content="Guia do 8o Torneio de Gateball da Federação Sul Matogrossense em Campo Grande, com programação, contatos, hospedagem acessível e dicas de comida."
+    />
+    <style>
+      :root {
+        --bg: #f4efe6;
+        --bg-strong: #ece1d2;
+        --panel: rgba(255, 250, 242, 0.9);
+        --ink: #17213a;
+        --muted: #51647d;
+        --accent: #c9582f;
+        --accent-2: #1d6b57;
+        --line: #ddcfbf;
+        --shadow: 0 18px 40px rgba(23, 33, 58, 0.1);
+        --radius: 22px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        color: var(--ink);
+        background:
+          radial-gradient(circle at top left, rgba(201, 88, 47, 0.16), transparent 28%),
+          radial-gradient(circle at top right, rgba(29, 107, 87, 0.14), transparent 28%),
+          linear-gradient(180deg, #f7f1e8 0%, #f1e5d6 100%);
+        font: 16px/1.6 "Avenir Next", "Trebuchet MS", system-ui, sans-serif;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .page {
+        width: min(1120px, calc(100% - 2rem));
+        margin: 0 auto;
+        padding: 1rem 0 3rem;
+      }
+
+      .hero,
+      .section {
+        background: var(--panel);
+        border: 1px solid rgba(221, 207, 191, 0.9);
+        box-shadow: var(--shadow);
+        backdrop-filter: blur(10px);
+      }
+
+      .hero {
+        border-radius: calc(var(--radius) + 8px);
+        padding: clamp(1.2rem, 2.8vw, 2.2rem);
+        display: grid;
+        gap: 1.25rem;
+        overflow: hidden;
+        position: relative;
+      }
+
+      .hero::after {
+        content: "";
+        position: absolute;
+        inset: auto -20% -40% auto;
+        width: 320px;
+        height: 320px;
+        border-radius: 999px;
+        background: radial-gradient(circle, rgba(201, 88, 47, 0.16), transparent 68%);
+        pointer-events: none;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.38rem 0.75rem;
+        border-radius: 999px;
+        background: rgba(29, 107, 87, 0.12);
+        color: var(--accent-2);
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        width: fit-content;
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+
+      h1 {
+        font-size: clamp(2.15rem, 5vw, 4.1rem);
+        line-height: 0.98;
+        max-width: 12ch;
+      }
+
+      .hero-copy {
+        display: grid;
+        gap: 0.9rem;
+        max-width: 68rem;
+      }
+
+      .lede {
+        font-size: clamp(1rem, 1.7vw, 1.12rem);
+        color: var(--muted);
+        max-width: 72ch;
+      }
+
+      .hero-media {
+        display: grid;
+        grid-template-columns: 1.3fr 1fr 1fr;
+        gap: 0.75rem;
+      }
+
+      .hero-figure {
+        margin: 0;
+        overflow: hidden;
+        border-radius: 18px;
+        border: 1px solid var(--line);
+        background: rgba(255, 255, 255, 0.72);
+        min-height: 180px;
+        display: grid;
+      }
+
+      .hero-figure img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .hero-figure figcaption {
+        padding: 0.55rem 0.75rem 0.7rem;
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+
+      .meta-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 0.8rem;
+      }
+
+      .meta {
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 0.9rem 1rem;
+        background: rgba(255, 255, 255, 0.75);
+      }
+
+      .meta-label {
+        display: block;
+        color: var(--muted);
+        font-size: 0.82rem;
+        letter-spacing: 0.02em;
+        text-transform: uppercase;
+        margin-bottom: 0.2rem;
+      }
+
+      .meta-value {
+        font-weight: 700;
+      }
+
+      .stack {
+        display: grid;
+        gap: 1rem;
+      }
+
+      .section {
+        border-radius: var(--radius);
+        padding: clamp(1rem, 2.6vw, 1.6rem);
+      }
+
+      .section h2 {
+        font-size: clamp(1.4rem, 3vw, 2rem);
+        margin-bottom: 0.85rem;
+      }
+
+      .subtle {
+        color: var(--muted);
+      }
+
+      .grid-2 {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+      }
+
+      .card,
+      .timeline-item,
+      .hotel-card,
+      .food-card {
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        background: rgba(255, 255, 255, 0.8);
+      }
+
+      .card,
+      .timeline-item,
+      .food-card {
+        padding: 1rem;
+      }
+
+      .timeline {
+        display: grid;
+        gap: 0.75rem;
+      }
+
+      .timeline-item {
+        display: grid;
+        grid-template-columns: 120px 1fr;
+        gap: 0.9rem;
+        align-items: start;
+      }
+
+      .time {
+        font-weight: 800;
+        color: var(--accent);
+      }
+
+      .hotel-list,
+      .food-list {
+        display: grid;
+        gap: 0.8rem;
+      }
+
+      .hotel-card {
+        padding: 1rem;
+      }
+
+      .hotel-top,
+      .food-top {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+
+      .price {
+        flex: none;
+        padding: 0.35rem 0.7rem;
+        border-radius: 999px;
+        background: rgba(201, 88, 47, 0.12);
+        color: var(--accent);
+        font-weight: 800;
+        white-space: nowrap;
+      }
+
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+        margin-top: 0.65rem;
+      }
+
+      .chip {
+        display: inline-flex;
+        align-items: center;
+        padding: 0.26rem 0.62rem;
+        border-radius: 999px;
+        background: rgba(29, 107, 87, 0.1);
+        color: var(--accent-2);
+        border: 1px solid rgba(29, 107, 87, 0.16);
+        font-size: 0.82rem;
+        font-weight: 700;
+      }
+
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-top: 0.7rem;
+      }
+
+      .link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        text-decoration: none;
+        padding: 0.45rem 0.7rem;
+        border-radius: 999px;
+        border: 1px solid var(--line);
+        background: rgba(255, 255, 255, 0.75);
+        font-size: 0.92rem;
+      }
+
+      .link:hover {
+        border-color: var(--accent);
+      }
+
+      .link.primary {
+        border-color: rgba(201, 88, 47, 0.25);
+        background: rgba(201, 88, 47, 0.1);
+      }
+
+      .highlight {
+        border-left: 4px solid var(--accent);
+        padding-left: 0.9rem;
+      }
+
+      .note {
+        font-size: 0.92rem;
+        color: var(--muted);
+        margin-top: 0.8rem;
+      }
+
+      .contact-list,
+      .bullets {
+        display: grid;
+        gap: 0.5rem;
+      }
+
+      .bullets {
+        padding-left: 1.15rem;
+      }
+
+      .bullets li {
+        padding-left: 0.25rem;
+      }
+
+      .footer {
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.9rem;
+        padding: 1rem 0 0.4rem;
+      }
+
+      @media (max-width: 920px) {
+        .meta-grid,
+        .grid-2 {
+          grid-template-columns: 1fr 1fr;
+        }
+
+        .hero-media {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 680px) {
+        .page {
+          width: min(100% - 1rem, 1120px);
+          padding-top: 0.5rem;
+        }
+
+        .meta-grid,
+        .grid-2,
+        .timeline-item {
+          grid-template-columns: 1fr;
+        }
+
+        .hotel-top,
+        .food-top {
+          flex-direction: column;
+        }
+
+        h1 {
+          max-width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero" aria-labelledby="title">
+        <div class="hero-copy">
+          <div class="eyebrow">Guia do participante</div>
+          <h1 id="title">8o Torneio de Gateball da Federação Sul Matogrossense</h1>
+          <p class="lede">
+            Página de apoio para quem vai a Campo Grande em 19 de abril de 2026. Reúne
+            programação, contatos, hospedagem acessível e sugestões práticas de onde comer e o que
+            fazer na cidade.
+          </p>
+        </div>
+
+        <div class="hero-media" aria-label="Imagens de apoio">
+          <figure class="hero-figure">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Gate%20Ball.jpg"
+              alt="Jogo de gateball em campo aberto"
+            />
+            <figcaption>Gateball em ação, imagem de apoio.</figcaption>
+          </figure>
+          <figure class="hero-figure">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Vista%20de%20Campo%20Grande%20%28Mato%20Grosso%20do%20Sul%29.JPG"
+              alt="Vista da cidade de Campo Grande, Mato Grosso do Sul"
+            />
+            <figcaption>Vista de Campo Grande.</figcaption>
+          </figure>
+          <figure class="hero-figure">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Mato%20Grosso%20do%20Sul.jpg"
+              alt="Mapa do estado de Mato Grosso do Sul"
+            />
+            <figcaption>Mapa do Mato Grosso do Sul.</figcaption>
+          </figure>
+        </div>
+
+        <div class="meta-grid" role="list" aria-label="Resumo rápido">
+          <div class="meta" role="listitem">
+            <span class="meta-label">Data</span>
+            <span class="meta-value">19/04/2026</span>
+          </div>
+          <div class="meta" role="listitem">
+            <span class="meta-label">Cidade</span>
+            <span class="meta-value">Campo Grande, MS</span>
+          </div>
+          <div class="meta" role="listitem">
+            <span class="meta-label">Local</span>
+            <span class="meta-value">Associação Campo-grandense de Beisebol</span>
+          </div>
+          <div class="meta" role="listitem">
+            <span class="meta-label">Endereço</span>
+            <span class="meta-value">Av. Filinto Muller, 2520</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="stack" style="margin-top: 1rem">
+        <section class="section" aria-labelledby="venue-title">
+          <h2 id="venue-title">Quando e onde</h2>
+          <div class="grid-2">
+            <div class="card">
+              <p class="subtle">Sede</p>
+              <p><strong>Sede da Associação Campo-grandense de Beisebol</strong></p>
+              <p>Av. Filinto Muller, 2520, Campo Grande, MS.</p>
+              <div class="links">
+                <a
+                  class="link"
+                  href="https://www.google.com/maps/search/?api=1&query=Av.%20Filinto%20Muller%2C%202520%2C%20Campo%20Grande%20MS"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Abrir no mapa</a
+                >
+              </div>
+            </div>
+            <div class="card">
+              <p class="subtle">Observação útil</p>
+              <p>
+                Para quem vai de fora, vale concentrar hospedagem em áreas centrais ou no eixo
+                Filinto Muller, Afonso Pena, Barão do Rio Branco e Santa Fé. Isso reduz tempo de
+                deslocamento e mantém o custo sob controle.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="program-title">
+          <h2 id="program-title">Programação</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="time">07:00</div>
+              <div>
+                <strong>Recepção e coffee break</strong>
+                <p class="subtle">Chegada, credenciamento e acolhida dos participantes.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="time">07:30</div>
+              <div>
+                <strong>Cerimônia de abertura</strong>
+                <p class="subtle">Momento oficial de abertura do torneio.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="time">08:00</div>
+              <div>
+                <strong>Início dos jogos</strong>
+                <p class="subtle">A primeira rodada começa às 8h.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="rules-title">
+          <h2 id="rules-title">Categorias, inscrições e taxas</h2>
+          <div class="grid-2">
+            <div class="card">
+              <p class="subtle">Categorias</p>
+              <ul class="bullets">
+                <li><strong>Koreisha</strong> - 70 anos ou mais</li>
+                <li><strong>Soonen</strong> - Livre, sem restrição de idade</li>
+              </ul>
+            </div>
+            <div class="card">
+              <p class="subtle">Inscrições e valores</p>
+              <ul class="bullets">
+                <li>Inscrições até <strong>13/04/2026</strong></li>
+                <li>Taxa de inscrição: <strong>R$ 150,00</strong></li>
+                <li>Almoço: <strong>R$ 50,00</strong></li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="contacts-title">
+          <h2 id="contacts-title">Contatos</h2>
+          <div class="grid-2">
+            <div class="card">
+              <p><strong>Sr. Yoshiaki Aratani</strong></p>
+              <p>(67) 99944-3667</p>
+              <p>yaratani@hotmail.com</p>
+            </div>
+            <div class="card">
+              <p><strong>Sra. Neuza Aratani</strong></p>
+              <p>(67) 99922-7339</p>
+              <p class="subtle">Contato adicional</p>
+            </div>
+            <div class="card">
+              <p><strong>Sr. Lindolfo Mise</strong></p>
+              <p>(67) 99922-7339</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="stay-title">
+          <h2 id="stay-title">Hospedagem em Campo Grande</h2>
+          <p class="subtle">
+            Ordem pensada para custo-benefício prático: preço acessível, boa reputação e
+            deslocamento razoável para o torneio. Valores abaixo são de buscas públicas recentes e
+            podem mudar.
+          </p>
+
+          <div class="hotel-list" style="margin-top: 0.9rem">
+            <article class="hotel-card">
+              <div class="hotel-top">
+                <div>
+                  <h3>Hotel Mohave</h3>
+                  <p class="subtle">Av. Afonso Pena, 602, Amambai</p>
+                </div>
+                <div class="price">R$ 350/noite</div>
+              </div>
+              <div class="chips">
+                <span class="chip">3 estrelas</span>
+                <span class="chip">Café da manhã incluso</span>
+                <span class="chip">Estacionamento grátis</span>
+                <span class="chip">Wi-Fi grátis</span>
+              </div>
+              <p class="note">
+                Boa combinação de localização central, custo e estrutura para quem quer ficar perto
+                do eixo urbano principal.
+              </p>
+              <div class="links">
+                <a class="link primary" href="https://hotelmohave.com.br/" target="_blank" rel="noreferrer"
+                  >Ver site oficial</a
+                >
+              </div>
+            </article>
+
+            <article class="hotel-card">
+              <div class="hotel-top">
+                <div>
+                  <h3>Jandaia Hotel Campo Grande</h3>
+                  <p class="subtle">Rua Barão do Rio Branco, 1271, Centro</p>
+                </div>
+                <div class="price">R$ 380/noite</div>
+              </div>
+              <div class="chips">
+                <span class="chip">3.5 estrelas</span>
+                <span class="chip">2 restaurantes</span>
+                <span class="chip">Café da manhã incluso</span>
+                <span class="chip">Estacionamento grátis</span>
+              </div>
+              <p class="note">
+                Muito forte para quem quer ficar no centro e resolver tudo a pé ou com deslocamento
+                curto.
+              </p>
+              <div class="links">
+                <a class="link primary" href="https://www.booking.com/hotel/br/jandaia.pt-br.html" target="_blank" rel="noreferrer"
+                  >Ver no Booking</a
+                >
+              </div>
+            </article>
+
+            <article class="hotel-card">
+              <div class="hotel-top">
+                <div>
+                  <h3>Hotel Ipê MS</h3>
+                  <p class="subtle">Rua Ceará, 1834, Santa Fé</p>
+                </div>
+                <div class="price">R$ 330/noite</div>
+              </div>
+              <div class="chips">
+                <span class="chip">3 estrelas</span>
+                <span class="chip">Café da manhã incluso</span>
+                <span class="chip">Estacionamento grátis</span>
+                <span class="chip">Wi-Fi grátis</span>
+              </div>
+              <p class="note">
+                Boa alternativa intermediária, com avaliação forte e estrutura honesta para
+                viagem em grupo.
+              </p>
+              <div class="links">
+                <a class="link primary" href="https://www.booking.com/hotel/br/ipe-ms.pt-br.html" target="_blank" rel="noreferrer"
+                  >Ver no Booking</a
+                >
+              </div>
+            </article>
+
+            <article class="hotel-card">
+              <div class="hotel-top">
+                <div>
+                  <h3>Hotel Vale Verde</h3>
+                  <p class="subtle">Av. Afonso Pena, 106, Amambai</p>
+                </div>
+                <div class="price">R$ 390/noite</div>
+              </div>
+              <div class="chips">
+                <span class="chip">3.5 estrelas</span>
+                <span class="chip">Piscina</span>
+                <span class="chip">Café da manhã incluso</span>
+                <span class="chip">Estacionamento grátis</span>
+              </div>
+              <p class="note">
+                Central e confortável, vale a pena quando o grupo quer algo simples e bem
+                localizado.
+              </p>
+              <div class="links">
+                <a class="link primary" href="https://www.booking.com/hotel/br/vale-verde-campo-grande.html" target="_blank" rel="noreferrer"
+                  >Ver no Booking</a
+                >
+              </div>
+            </article>
+
+            <article class="hotel-card">
+              <div class="hotel-top">
+                <div>
+                  <h3>Cerrado Hotel LTDA</h3>
+                  <p class="subtle">Travessa Pepe Simioli, 93, Centro</p>
+                </div>
+                <div class="price">R$ 320-370/noite</div>
+              </div>
+              <div class="chips">
+                <span class="chip">3 estrelas</span>
+                <span class="chip">Café da manhã incluso</span>
+                <span class="chip">Wi-Fi grátis</span>
+                <span class="chip">Estacionamento grátis</span>
+              </div>
+              <p class="note">
+                Opção central útil para quem prioriza praticidade sem sair da faixa acessível.
+              </p>
+              <div class="links">
+                <a class="link primary" href="https://www.booking.com/hotel/br/cerrado-ltda.html" target="_blank" rel="noreferrer"
+                  >Ver no Booking</a
+                >
+              </div>
+            </article>
+
+            <article class="hotel-card">
+              <div class="hotel-top">
+                <div>
+                  <h3>Hotel Metropolitan</h3>
+                  <p class="subtle">Av. Presidente Ernesto Geisel, 5100</p>
+                </div>
+                <div class="price">R$ 290/noite</div>
+              </div>
+              <div class="chips">
+                <span class="chip">3 estrelas</span>
+                <span class="chip">Café da manhã incluso</span>
+                <span class="chip">Piscina</span>
+                <span class="chip">Estacionamento grátis</span>
+              </div>
+              <p class="note">
+                Uma das opções mais acessíveis desta lista entre os hotéis de categoria padrão, mas
+                também um pouco mais afastado do local do torneio.
+              </p>
+              <div class="links">
+                <a class="link primary" href="https://www.booking.com/hotel/br/metropolitan.es-ar.html" target="_blank" rel="noreferrer"
+                  >Ver no Booking</a
+                >
+              </div>
+            </article>
+
+            <article class="hotel-card">
+              <div class="hotel-top">
+                <div>
+                  <h3>ibis budget Campo Grande</h3>
+                  <p class="subtle">Av. Mato Grosso, 5617, Caranda Bosque</p>
+                </div>
+                <div class="price">R$ 170-190/noite</div>
+              </div>
+              <div class="chips">
+                <span class="chip">Budget</span>
+                <span class="chip">Café da manhã opcional</span>
+                <span class="chip">Estacionamento grátis</span>
+                <span class="chip">Wi-Fi grátis</span>
+              </div>
+              <p class="note">
+                Melhor escolha se a prioridade absoluta for economizar. É mais distante, mas muito
+                competitivo em valor.
+              </p>
+              <div class="links">
+                <a class="link primary" href="https://www.booking.com/hotel/br/ibis-budget-campo-grande.html" target="_blank" rel="noreferrer"
+                  >Ver no Booking</a
+                >
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" aria-labelledby="food-title">
+          <h2 id="food-title">O que fazer em Campo Grande</h2>
+          <p class="subtle">
+            Foco em lugares úteis para quem viaja para torneio: comida regional, opções japonesas e
+            paradas rápidas no centro.
+          </p>
+
+          <div class="food-list" style="margin-top: 0.9rem">
+            <article class="food-card highlight">
+              <div class="food-top">
+                <div>
+                  <h3>Restaurante Casa do Peixe</h3>
+                  <p class="subtle">Rua Dr. João Rosa Pires, 1030, Amambaí</p>
+                </div>
+                <div class="price">Destaque</div>
+              </div>
+              <p>
+                Um dos alvos principais da lista. Boa pedida para almoço ou jantar, com peixe,
+                frutos do mar, comida brasileira e também sushi.
+              </p>
+              <div class="links">
+                <a
+                  class="link"
+                  href="https://www.google.com/maps/search/?api=1&query=Restaurante%20Casa%20do%20Peixe%20Campo%20Grande%20MS"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Abrir no mapa</a
+                >
+              </div>
+            </article>
+
+            <article class="food-card highlight">
+              <div class="food-top">
+                <div>
+                  <h3>Beto Sucos e Lanches</h3>
+                  <p class="subtle">Av. Fernando Corrêa da Costa, 373, Centro</p>
+                </div>
+                <div class="price">Destaque</div>
+              </div>
+              <p>
+                Parada prática e acessível para café da manhã, lanche ou refeição rápida. Os cadastros
+                públicos encontrados o colocam no Centro; para quem estiver circulando pelo eixo
+                Ernesto Geisel / Centro, é uma parada rápida e muito útil.
+              </p>
+              <div class="links">
+                <a
+                  class="link"
+                  href="https://www.google.com/maps/search/?api=1&query=Beto%20Sucos%20Campo%20Grande%20MS"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Abrir no mapa</a
+                >
+              </div>
+            </article>
+
+            <article class="food-card">
+              <div class="food-top">
+                <div>
+                  <h3>Feira Central de Campo Grande</h3>
+                  <p class="subtle">Rua 14 de Julho, 3351, Centro</p>
+                </div>
+                <div class="price">Sobá</div>
+              </div>
+              <p>
+                Melhor ponto para experimentar sobá e outras comidas típicas locais. É a escolha
+                mais direta para quem quer a experiência cultural da cidade.
+              </p>
+            </article>
+
+            <article class="food-card">
+              <div class="food-top">
+                <div>
+                  <h3>Sobaria Hikari</h3>
+                  <p class="subtle">Rua Argemiro Fialho, 549, Vila Bandeirantes</p>
+                </div>
+                <div class="price">Japonesa / sobá</div>
+              </div>
+              <p>
+                Boa opção para quem quer culinária japonesa com sobá, yakisoba e sushi sem sair da
+                cidade.
+              </p>
+            </article>
+
+            <article class="food-card">
+              <div class="food-top">
+                <div>
+                  <h3>Mercadão Municipal</h3>
+                  <p class="subtle">Rua Sete de Setembro, 65, Centro</p>
+                </div>
+                <div class="price">Tradicional</div>
+              </div>
+              <p>
+                Parada clássica para conhecer produtos regionais, peixes, lanches e a circulação
+                local do centro.
+              </p>
+            </article>
+
+            <article class="food-card">
+              <div class="food-top">
+                <div>
+                  <h3>Outras ideias úteis</h3>
+                  <p class="subtle">Boa para encaixar entre jogos</p>
+                </div>
+                <div class="price">Centro / rota</div>
+              </div>
+              <ul class="bullets">
+                <li><strong>Churrascarias e cafés do Centro</strong> para refeição rápida entre deslocamentos.</li>
+                <li><strong>Restaurantes perto da Afonso Pena</strong> para jantar depois do torneio.</li>
+                <li><strong>Feira Central à noite</strong> se o grupo quiser comer sobá com clima local.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <p class="footer">
+        Informações de hospedagem e comida consolidadas em 02/04/2026 a partir de listas públicas.
+        Preços, horários e disponibilidade podem mudar.
+      </p>
+    </main>
+  </body>
+</html>
